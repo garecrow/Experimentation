@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vesktop Overlay</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="overlay">
+      <header class="overlay__header">
+        <div>
+          <p class="overlay__title">Vesktop Overlay</p>
+          <p class="overlay__subtitle">Linux-friendly Discord overlay</p>
+        </div>
+        <div class="overlay__status" id="connectionStatus">Connecting…</div>
+      </header>
+
+      <section class="overlay__controls">
+        <button id="toggleOverlay" class="ghost">Hide overlay (Ctrl/Cmd+Shift+O)</button>
+        <div class="controls__row">
+          <button id="muteButton">Mute</button>
+          <button id="deafenButton">Deafen</button>
+          <label class="checkbox">
+            <input id="clickthrough" type="checkbox" />
+            <span>Click-through</span>
+          </label>
+          <select id="theme">
+            <option value="system">System</option>
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="overlay__content">
+        <div class="channel" id="channel">Waiting for voice channel…</div>
+        <ul class="members" id="members"></ul>
+      </section>
+
+      <section class="overlay__notifications">
+        <h3>Recent notifications</h3>
+        <ul id="notifications" class="notifications"></ul>
+      </section>
+    </main>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

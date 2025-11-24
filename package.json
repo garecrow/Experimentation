@@ -1,0 +1,14 @@
+{
+  "name": "vesktop-overlay",
+  "version": "0.1.0",
+  "description": "Open overlay for Vesktop that mirrors Discord overlay features on Linux",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron src/main.js",
+    "start:dev": "OVERLAY_DEV=1 electron --enable-logging src/main.js"
+  },
+  "dependencies": {
+    "discord-rpc": "^4.0.1",
+    "electron": "^28.2.0"
+  }
+}
